@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>emotion_companion_bot</name>
+  <version>0.0.1</version>
+  <description>Emotion-Aware Companion Bot using ROS2, OpenCV, and pyttsx3</description>
+  <maintainer email="keerthini2905@gmail.com">Keerthini</maintainer>
+  <license>MIT</license>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+</package>
